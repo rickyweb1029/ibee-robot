@@ -1,0 +1,6 @@
+{
+  "name": "城堡攻防戰 | Castle Blueprint & Defense",
+  "description": "三階段 3D 城堡建設與塔防守城網頁遊戲：限時依參考圖拼裝城堡、戰術部署弓箭手與騎士法師軍隊，並扛住敵軍攻城波次。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
